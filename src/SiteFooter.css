@@ -1,0 +1,122 @@
+.instagram-follow {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  margin-block: clamp(1.5rem, 5vw, 3rem);
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid #e7c5b9;
+  border-radius: 0.5rem;
+  background: #f6e5de;
+}
+
+.instagram-follow h2 {
+  font-size: clamp(1.85rem, 4.25vw, 3rem);
+}
+
+.instagram-follow p {
+  margin-top: 0.5rem;
+}
+
+.instagram-follow .instagram-follow__button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 48rem) {
+  .instagram-follow {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2rem;
+  }
+}
+
+.store-footer {
+  --footer-text: #fcf4e9;
+  --footer-muted: #e6d4c4;
+  --footer-border: #896d5f;
+  background: #30221d;
+  color: var(--footer-text);
+}
+
+.store-footer__content {
+  display: grid;
+  gap: 1rem;
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+
+.store-footer a {
+  color: var(--footer-text);
+  text-decoration: none;
+}
+
+.store-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.store-footer a:focus-visible {
+  outline: 2px solid var(--footer-text);
+  outline-offset: 4px;
+}
+
+.store-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font: 2rem / 1 Georgia, serif;
+}
+
+.store-footer p {
+  max-width: 30ch;
+  margin-top: 0.35rem;
+  color: var(--footer-muted);
+}
+
+.store-footer__links,
+.store-footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.store-footer__links a,
+.store-footer__social a,
+.store-footer__bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.store-footer__social a {
+  padding-inline: 0.875rem;
+  border: 1px solid var(--footer-border);
+  border-radius: 0.3rem;
+}
+
+.store-footer__social a:hover {
+  background: #48342b;
+}
+
+.store-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  padding-block: 0.5rem;
+  border-top: 1px solid var(--footer-border);
+  color: var(--footer-muted);
+}
+
+@media (min-width: 48rem) {
+  .store-footer__content {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+}
